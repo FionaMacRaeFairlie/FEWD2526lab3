@@ -1,4 +1,4 @@
-import FoodItem from "./FoodItem";
+import FoodItem from "./FoodItem.jsx";
 import MenuCategoryRow from "./MenuCategoryRow.jsx";
 
 const MenuTable = ({ items , filterText, inStockOnly }) => {

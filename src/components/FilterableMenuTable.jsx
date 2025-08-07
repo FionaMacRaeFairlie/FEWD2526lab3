@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import SearchBar from './SearchBar';
-import MenuItem from './MenuItem';
+import MenuTable from './MenuTable';
 
 const FilterableMenuTable = ({ items }) => {
     const [filterText, setFilterText] = useState('');
@@ -12,7 +12,7 @@ const FilterableMenuTable = ({ items }) => {
                 inStockOnly={inStockOnly}
                 onFilterTextChange={setFilterText}
                 onInStockOnlyChange={setInStockOnly} />
-            <MenuItem items={items}
+            <MenuTable items={items}
                 filterText={filterText}
                 inStockOnly={inStockOnly} />
         </div>
